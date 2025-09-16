@@ -1,0 +1,203 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>A To Z Tree Service | Birmingham</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --black: #000000;
+      --white: #ffffff;
+      --gray: #f5f5f5;
+      --dark-gray: #111111;
+    }
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    body { font-family: 'Open Sans', sans-serif; color: var(--dark-gray); background: var(--white); line-height: 1.6; }
+    h1, h2, h3 { font-family: 'Montserrat', sans-serif; }
+    h1 { font-size: 3rem; }
+    h2 { font-size: 2rem; margin-bottom: 1rem; }
+    h3 { font-size: 1.5rem; margin-bottom: 0.5rem; }
+    section { padding: 4rem 1.5rem; }
+    .container { max-width: 1100px; margin: auto; }
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 0.8rem 1.5rem; border-radius: 8px; font-weight: 600;
+      text-decoration: none; transition: 0.3s ease;
+    }
+    .btn-call { background: var(--white); color: var(--black); border: 2px solid var(--white); }
+    .btn-call:hover { background: #ddd; }
+    .btn-wa { background: var(--black); color: var(--white); border: 2px solid var(--white); }
+    .btn-wa:hover { background: #333; }
+    /* Hero */
+    .hero {
+      position: relative; text-align: center; color: var(--white);
+      background: url('https://images.unsplash.com/photo-1581092338791-5015db6a75fc?auto=format&fit=crop&w=1600&q=80') no-repeat center/cover;
+    }
+    .hero::before {
+      content: ""; position: absolute; inset: 0; background: rgba(0,0,0,0.7);
+    }
+    .hero-content { position: relative; z-index: 1; padding: 6rem 1.5rem; }
+    .hero h1 { margin-bottom: 1rem; }
+    .hero p { font-size: 1.25rem; margin-bottom: 2rem; }
+    .hero-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; }
+    /* Services */
+    .services { background: var(--white); }
+    .grid { display: grid; gap: 2rem; }
+    @media(min-width:768px){ .grid-3 { grid-template-columns: repeat(3,1fr); } }
+    .service-card { border-radius: 12px; overflow: hidden; background: var(--gray); box-shadow: 0 4px 10px rgba(0,0,0,0.1); transition: 0.3s; }
+    .service-card:hover { transform: translateY(-5px); }
+    .service-card img { width: 100%; height: 200px; object-fit: cover; filter: grayscale(100%); transition: 0.5s; }
+    .service-card img:hover { filter: grayscale(0); }
+    .service-card .content { padding: 1.5rem; }
+    /* About */
+    .about { background: var(--gray); text-align: center; }
+    /* Map */
+    iframe { width: 100%; border: 0; border-radius: 12px; }
+    /* Reviews */
+    .reviews { background: var(--white); }
+    .review-card { background: var(--gray); padding: 1.5rem; border-radius: 12px; box-shadow: 0 2px 8px rgba(0,0,0,0.05); text-align: left; }
+    .stars { color: gold; margin-bottom: 0.5rem; }
+    /* CTA */
+    .cta { background: var(--black); color: var(--white); text-align: center; }
+    .cta h2 { color: var(--white); }
+    .cta p { margin-bottom: 2rem; }
+    /* Footer */
+    footer { background: var(--dark-gray); color: #bbb; text-align: center; padding: 2rem 1.5rem; font-size: 0.9rem; }
+  </style>
+</head>
+<body>
+  <!-- Hero -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Birmingham’s Professional Tree Service</h1>
+      <p>Safe • Reliable • Fully Insured • Competitive Pricing</p>
+      <div class="hero-buttons">
+        <a href="tel:07535251771" class="btn btn-call">📞 Call Now</a>
+        <a href="https://wa.me/447535251771" target="_blank" class="btn btn-wa">💬 WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section class="services">
+    <div class="container">
+      <h2 class="center">Our Tree Services</h2>
+      <div class="grid grid-3">
+        <div class="service-card">
+          <img src="https://images.unsplash.com/photo-1544785349-903a936b53b4?auto=format&fit=crop&w=800&q=80" alt="Tree Removal">
+          <div class="content">
+            <h3>Tree Removal</h3>
+            <p>Removal of dangerous or unwanted trees safely and efficiently.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <img src="https://images.unsplash.com/photo-1581091215367-075f5d7a9db5?auto=format&fit=crop&w=800&q=80" alt="Tree Pruning">
+          <div class="content">
+            <h3>Tree Pruning & Trimming</h3>
+            <p>Keep trees healthy, balanced, and safe with expert pruning.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <img src="https://images.unsplash.com/photo-1599529640255-90f02148c0b2?auto=format&fit=crop&w=800&q=80" alt="Stump Grinding">
+          <div class="content">
+            <h3>Stump Grinding</h3>
+            <p>Stumps removed—no mess left behind.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <img src="https://images.unsplash.com/photo-1581287414614-7bff12e8d4b3?auto=format&fit=crop&w=800&q=80" alt="Emergency Services">
+          <div class="content">
+            <h3>Emergency Services</h3>
+            <p>Storm damage? Fallen tree? 24/7 emergency callouts.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <img src="https://images.unsplash.com/photo-1599626781406-b9e1b1e062f8?auto=format&fit=crop&w=800&q=80" alt="Hedge Cutting">
+          <div class="content">
+            <h3>Hedge Cutting & Shaping</h3>
+            <p>Neat, clean, and professionally shaped hedges.</p>
+          </div>
+        </div>
+        <div class="service-card">
+          <img src="https://images.unsplash.com/photo-1567016548366-1858d132a1c1?auto=format&fit=crop&w=800&q=80" alt="Residential & Commercial">
+          <div class="content">
+            <h3>Residential & Commercial</h3>
+            <p>Services for homes, gardens, and businesses alike.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section class="about">
+    <div class="container">
+      <h2>About A To Z Tree Service</h2>
+      <p>
+        We are Birmingham-based, fully insured tree care experts. With years of experience,
+        our team handles every job with safety, precision, and care. Whether you need emergency removal,
+        pruning, stump grinding or hedge work—we pride ourselves on leaving every site clean and safe.
+      </p>
+    </div>
+  </section>
+
+  <!-- Location -->
+  <section>
+    <div class="container">
+      <h2>Our Location</h2>
+      <iframe
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2436.209962508979!2d-1.8985758841873652!3d52.489471879809144!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4870bc96b6eabddf%3A0x2dcb09ff6f97f4bb!2sBirmingham!5e0!3m2!1sen!2suk!4v1634043400506!5m2!1sen!2suk"
+        height="450" allowfullscreen="" loading="lazy"></iframe>
+    </div>
+  </section>
+
+  <!-- Reviews -->
+  <section class="reviews">
+    <div class="container">
+      <h2>What Our Customers Say</h2>
+      <div class="grid grid-3">
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p><em>“Excellent service! The team removed a dangerous tree quickly and with zero mess.”</em></p>
+          <p><strong>- James H.</strong></p>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p><em>“Very professional and friendly. They trimmed our hedges perfectly and cleaned up everything.”</em></p>
+          <p><strong>- Sophie L.</strong></p>
+        </div>
+        <div class="review-card">
+          <div class="stars">★★★★★</div>
+          <p><em>“Storm damage emergency handled fast. Very reliable team and great value.”</em></p>
+          <p><strong>- Mark R.</strong></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="cta">
+    <div class="container">
+      <h2>Need a Tree Service You Can Trust?</h2>
+      <p>Call us now or message on WhatsApp for a free quote.</p>
+      <div class="hero-buttons">
+        <a href="tel:07535251771" class="btn btn-call">📞 Call 07535 251 771</a>
+        <a href="https://wa.me/447535251771" target="_blank" class="btn btn-wa">💬 WhatsApp Chat</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="year"></span> A To Z Tree Service. All Rights Reserved.</p>
+    <p>Fully Insured ∙ Free Quotes ∙ Emergency Callouts</p>
+  </footer>
+
+  <script>
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
